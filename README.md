@@ -50,3 +50,7 @@ python weather_card.py --municipality 13101 --output weather.svg
 
 公開ウェブページ用のデータを参照するため、配信仕様の変更や欠測により取得できない場合があります。
 
+
+## テスト
+
+通信なしで実行できます。ルートフォルダで `python -m unittest discover -s tests -v` を実行してください。
