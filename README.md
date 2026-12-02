@@ -1,6 +1,6 @@
 # JMA Weather Card
 
-気象庁の公開予報から、日本語の朝の天気カードをSVG画像として生成します。実行するスクリプトは `weather_card.py` 1本です。AI、APIキー、PowerShellは不要です。朝ニュースとごみ収集は含みません。市場データの自動取得は行いません。
+気象庁の公開予報から、日本語の朝の天気カードをSVG画像として生成します。実行入口は `weather_card.py` です。AI、APIキー、PowerShellは不要です。朝ニュースとごみ収集は含みません。市場データの自動取得は行いません。
 
 ## 使い方
 
@@ -33,6 +33,14 @@ python weather_card.py --municipality 13101 --output weather.svg
 ```json
 {"usdjpy":{"value":150.20,"delta":0.35},"nikkei":{"value":40000,"delta":120},"sp500":{"value":6000,"delta":-5}}
 ```
+
+## ファイル構成
+
+- `weather_card.py`: コマンドラインの入口
+- `card_config.py`: 地域設定と任意の市場データの読み込み・検証
+- `jma_forecast.py`: 気象庁のデータ取得と日の出・日の入り・月の計算
+- `svg_card.py`: カードの描画とデモ用データ
+- `locations.example.json`: 千代田区の公開サンプル
 
 ## データ出典
 
