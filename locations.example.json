@@ -1,0 +1,17 @@
+{
+  "13101": {
+    "name": "千代田区",
+    "grid": [
+      139.781,
+      35.675
+    ],
+    "forecast_office": "130000",
+    "precipitation_area": "130010",
+    "precipitation_name": "東京",
+    "solar": [
+      35.694,
+      139.7536,
+      0
+    ]
+  }
+}

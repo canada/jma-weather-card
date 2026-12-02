@@ -1,0 +1,6 @@
+*.local.json
+*.private.json
+quotes.json
+__pycache__/
+/weather-card.svg
+
